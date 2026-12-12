@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBite — Paneer Wrap</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#24533F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#204F3B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#E99A50',
+        'light-on-secondary': '#292E2B',
+        'light-secondary-container': '#FFEEE2',
+        'light-on-secondary-container': '#2E1500',
+        'light-tertiary': '#396752',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F6F3EB',
+        'light-on-background': '#292E2B',
+        'light-surface': '#F6F3EB',
+        'light-surface-dim': '#E8E4DA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFECE3',
+        'light-surface-container': '#E8E4DA',
+        'light-surface-container-high': '#E1DDD2',
+        'light-surface-container-highest': '#DAD5C9',
+        'light-on-surface': '#292E2B',
+        'light-surface-variant': '#E8E4DA',
+        'light-on-surface-variant': '#5A625C',
+        'light-outline': '#737B75',
+        'light-outline-variant': '#DDD8CC',
+        'light-inverse-surface': '#292E2B',
+        'light-inverse-on-surface': '#F6F3EB',
+        'dark-primary': '#85B69D',
+        'dark-on-primary': '#002114',
+        'dark-primary-container': '#24533F',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB778',
+        'dark-on-secondary': '#2E1500',
+        'dark-secondary-container': '#6C3A00',
+        'dark-on-secondary-container': '#FFDCC1',
+        'dark-tertiary': '#A0D1B7',
+        'dark-on-tertiary': '#033826',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#161D19',
+        'dark-on-background': '#DDE5DD',
+        'dark-surface': '#161D19',
+        'dark-surface-dim': '#161D19',
+        'dark-surface-bright': '#2B322D',
+        'dark-surface-container-lowest': '#101512',
+        'dark-surface-container-low': '#1D2420',
+        'dark-surface-container': '#222A25',
+        'dark-surface-container-high': '#2B322D',
+        'dark-surface-container-highest': '#353D37',
+        'dark-on-surface': '#DDE5DD',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C0C8C2',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#DDE5DD',
+        'dark-inverse-on-surface': '#292E2B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"DM Sans"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-light-background flex flex-col justify-between border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <div>
+      <header class="px-page-margin py-gutter-sm border-b border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../menu/FoodMenu.html" aria-label="Back to Explore Menu" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Food Details</span>
+        </div>
+        <a href="../cart/Cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Open cart" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span id="cart-count" class="absolute -top-1.5 -right-1.5 min-w-4 h-4 px-1 rounded-sm bg-light-secondary text-light-on-secondary font-mono text-label-sm leading-4 text-center tabular-nums">2</span>
+        </a>
+      </header>
+
+      <!-- Main Content -->
+      <main class="px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+
+        <!-- Large Realistic Food Photograph -->
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4e_Hh5SJXPtD7sD-rjuh1C2kLcz2anha8KR6jsKgp1_DuBxwC-co5AQV-BKmTKOkoz8l9hwxDaBNS6ntBx3H4EQZLjUhdjgdlFnxf75WHwqm57g-bs4JEI8l9epIh6ZetxWt9-9ub4QTZOSBeKU5ozFyW3qPS6sUfTM2XeJ9ei7wWfQw1tQbQK5fiwqgJnmz33upgTZbjBMpEqdgpIdgL7vpIvw55-D0MZBPGJiP2YdeMIzQ" alt="Toasted Paneer Wrap sliced in half" class="w-full h-56 rounded object-cover border border-light-outline-variant">
+
+        <!-- Food Title, Veg Indicator, Availability & Price -->
+        <section aria-label="Item overview" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="inline-flex items-center justify-center w-3.5 h-3.5 border border-light-primary rounded-none shrink-0" title="Vegetarian" aria-label="Vegetarian">
+                <span class="w-1.5 h-1.5 bg-light-primary"></span>
+              </span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Vegetarian</span>
+            </div>
+            <span class="px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Available · Ready in 5 mins</span>
+          </div>
+
+          <div class="flex items-baseline justify-between gap-gutter-md">
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Paneer Wrap</h1>
+            <span class="font-mono text-headline-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="headline-md">₹65</span>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Soft whole-wheat flatbread filled with grilled spiced paneer cubes, sliced onions, shredded cabbage, and mint-coriander chutney. Prepared fresh for express pickup.
+          </p>
+        </section>
+
+        <!-- Clean Specification Rows -->
+        <section aria-label="Item details" class="rounded bg-light-surface-container-lowest border border-light-outline-variant divide-y divide-light-outline-variant">
+          <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Category</span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Meals</span>
+          </div>
+          <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Serving size</span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">1 Wrap (220g)</span>
+          </div>
+          <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pickup point</span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Express Counter 2</span>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Bottom Quantity & Add to Cart Bar -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Quantity</span>
+          <div class="inline-flex items-center border border-light-outline-variant rounded bg-light-surface-container-lowest">
+            <button type="button" onclick="updateQty(-1)" aria-label="Decrease quantity" class="w-9 h-9 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low border-r border-light-outline-variant">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+            </button>
+            <span id="qty-value" class="w-9 text-center font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">1</span>
+            <button type="button" onclick="updateQty(1)" aria-label="Increase quantity" class="w-9 h-9 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low border-l border-light-outline-variant">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </div>
+        <div class="text-right">
+          <span id="summary-text" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">1 item · ₹65</span>
+        </div>
+      </div>
+
+      <button id="add-to-cart-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="confirmAdd()" class="w-full h-12 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change flex items-center justify-center">
+        <span id="add-btn-label" class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">Add to Cart — ₹65</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    const unitPrice = 65;
+    let qty = 1;
+    let cartTotalItems = 2;
+
+    function updateQty(delta) {
+      qty = Math.max(1, Math.min(10, qty + delta));
+      const total = qty * unitPrice;
+      document.getElementById('qty-value').textContent = String(qty);
+      document.getElementById('summary-text').textContent = qty + (qty === 1 ? ' item · ₹' : ' items · ₹') + total;
+      document.getElementById('add-btn-label').textContent = 'Add to Cart — ₹' + total;
+    }
+
+    function confirmAdd() {
+      cartTotalItems += qty;
+      document.getElementById('cart-count').textContent = String(cartTotalItems);
+      const label = document.getElementById('add-btn-label');
+      label.textContent = 'Added ' + qty + ' to Cart';
+      setTimeout(() => {
+        label.textContent = 'Add to Cart — ₹' + (qty * unitPrice);
+      }, 1000);
+    }
+  </script>
+
+
+</body></html>
